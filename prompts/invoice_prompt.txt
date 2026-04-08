@@ -1,0 +1,15 @@
+﻿Extrahiere folgende Daten aus diesem Beleg:
+
+- Rechnungsdatum
+- Faelligkeitsdatum
+- Betrag (CHF)
+- Kategorie (Schweizer Steuerlogik)
+- Unterkategorie
+- Haendler
+- Abzugsfaehig (Ja/Nein)
+- Begruendung
+
+Antwort nur als JSON.
+
+Text:
+{text}
